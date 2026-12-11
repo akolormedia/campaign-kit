@@ -1,11 +1,11 @@
 # campaign-kit
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Bradbit writing kit](https://img.shields.io/badge/Bradbit-writing%20kit-1c1917)](https://github.com/akolormedia/bradbit-editor)
+[![Lukuma writing kit](https://img.shields.io/badge/Lukuma-writing%20kit-1c1917)](https://github.com/akolormedia/lukuma-editor)
 
-> Part of the Bradbit writing kits. Use it in **Bradbit Editor** or with `bradbit init`.
+> Part of the Lukuma writing kits. Use it in **Lukuma Text Editor** or with `lukuma init`.
 
-Base workspace for advertising campaigns with Bradbit. One project holds
+Base workspace for advertising campaigns with Lukuma. One project holds
 **one client** and all of its campaigns, brand manuals and references.
 
 ## When to use it
@@ -27,7 +27,7 @@ campaign folder for each brief.
 From the app: **New project** → **Advertising campaigns (campaign-kit)**.
 From the CLI:
 ```bash
-bradbit init my-client --kit campaign-kit
+lukuma init my-client --kit campaign-kit
 ```
 
 ## Quick start
@@ -115,33 +115,33 @@ flow; there is no slide editor yet.
 ## Language and aliases
 
 Kit instructions are English; the agent replies and writes deliverables in
-the language configured in Bradbit. Canonical command ids are English,
+the language configured in Lukuma. Canonical command ids are English,
 with Spanish aliases when the app runs in Spanish (`/cliente`,
 `/estrategia`, `/concepto`, ...). The editor sends the canonical id to the
 runtime.
 
 ## Versioning
 
-The Git assistant is a **general Bradbit capability**, not part of this
+The Git assistant is a **general Lukuma capability**, not part of this
 kit. When available in the app, `/save-version` inspects the working tree,
 summarizes the changes, proposes a version name and asks for approval. It
 only commits after the user approves. Never commit secrets or generated
 `exports/`.
 
-Technical note: Bradbit reads `.bradbit/` as the canonical kit folder. If
-you open the kit with OpenCode upstream, rename `.bradbit/` to
-`.opencode/`; Bradbit still reads `.opencode/` as legacy compatibility.
+Technical note: Lukuma reads `.lukuma/` as the canonical kit folder.
+`.bradbit/` and `.opencode/` are still read as legacy paths, so older
+projects keep working without changes.
 
 ## Documentation
 
-- [Bradbit Editor](https://github.com/akolormedia/bradbit-editor)
-- [Bradbit CLI](https://github.com/akolormedia/bradbit-cli)
-- [Installation guide](https://github.com/akolormedia/bradbit-editor/blob/main/docs/INSTALL.md) · [Español](https://github.com/akolormedia/bradbit-editor/blob/main/docs/INSTALL.es.md)
+- [Lukuma Text Editor](https://github.com/akolormedia/lukuma-editor)
+- [Lukuma CLI](https://github.com/akolormedia/lukuma-cli)
+- [Installation guide](https://github.com/akolormedia/lukuma-editor/blob/main/docs/INSTALL.md) · [Español](https://github.com/akolormedia/lukuma-editor/blob/main/docs/INSTALL.es.md)
 
 ## Contributing
 
-Issues and pull requests are welcome. Keep the kit declarative: agents, commands and skills belong in `.bradbit/`; instructions stay in English, canonical command IDs in English, and user-facing examples in Spanish.
+Issues and pull requests are welcome. Keep the kit declarative: agents, commands and skills belong in `.lukuma/`; instructions stay in English, canonical command IDs in English, and user-facing examples in Spanish.
 
 ## License
 
-MIT. See [`LICENSE`](LICENSE). The kit is content; **Bradbit Editor** and **Bradbit CLI** are also MIT licensed.
+MIT. See [`LICENSE`](LICENSE). The kit is content; **Lukuma Text Editor** and **Lukuma CLI** are also MIT licensed.
